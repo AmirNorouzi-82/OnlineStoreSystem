@@ -3,7 +3,6 @@ using Microsoft.EntityFrameworkCore;
 using OnlineStoreSystem.Models.DatabaseContext;
 using OnlineStoreSystem.Models.Entities;
 
-
 namespace OnlineStoreSystem.Controllers.Api
 {
     [ApiController]
@@ -17,17 +16,14 @@ namespace OnlineStoreSystem.Controllers.Api
             _context = context;
         }
 
-        
-
+        // GET: api/products
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Product>>> GetProducts()
         {
             return await _context.Products.ToListAsync();
         }
 
-        
-
-
+        // GET: api/products/{id}
         [HttpGet("{id}")]
         public async Task<ActionResult<Product>> GetProduct(int id)
         {
@@ -41,9 +37,7 @@ namespace OnlineStoreSystem.Controllers.Api
             return product;
         }
 
-        
-
-
+        // POST: api/products
         [HttpPost]
         public async Task<ActionResult<Product>> CreateProduct(Product product)
         {
@@ -53,9 +47,7 @@ namespace OnlineStoreSystem.Controllers.Api
             return CreatedAtAction(nameof(GetProduct), new { id = product.ProductId }, product);
         }
 
-        
-
-
+        // PUT: api/products/{id}
         [HttpPut("{id}")]
         public async Task<IActionResult> UpdateProduct(int id, Product product)
         {
@@ -85,9 +77,7 @@ namespace OnlineStoreSystem.Controllers.Api
             return NoContent();
         }
 
-        
-
-
+        // DELETE: api/products/{id}
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteProduct(int id)
         {
@@ -109,4 +99,3 @@ namespace OnlineStoreSystem.Controllers.Api
         }
     }
 }
-
