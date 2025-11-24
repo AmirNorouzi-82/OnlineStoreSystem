@@ -1,1 +1,11 @@
-{"Version":1,"Hash":"DrnySFWlzQmUwY8ZlX4Rk/DO/CIPgiepgSPs0IlUR0s=","Source":"OnlineStoreSystem.API","BasePath":"_content/OnlineStoreSystem.API","Mode":"Default","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}
+{
+  "Version": 1,
+  "Hash": "aTqP+TCezerVXLCUnSAIld466FXKxX/jdpDXeHUvJrs=",
+  "Source": "OnlineStoreSystem.API",
+  "BasePath": "_content/OnlineStoreSystem.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

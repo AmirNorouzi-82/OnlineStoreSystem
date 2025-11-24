@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "djwcTycjcRs=",
+  "dgSpecHash": "8gvhFQTRwStziPU/S8rE9HOBwKAV8LmRxVebEbf2j1JPej6SWrLSPou5gU0K39wZ/BQezuB4WFgK4o+AR9LEnQ==",
   "success": true,
-  "projectFilePath": "E:\\Csharp\\OnlineStoreSystem\\src\\Core\\OnlineStoreSystem.Domain\\OnlineStoreSystem.Domain.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\Asus\\Desktop\\onlinestore\\OnlineStoreSystem\\src\\Core\\OnlineStoreSystem.Domain\\OnlineStoreSystem.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\7.0.12\\microsoft.windowsdesktop.app.ref.7.0.12.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.netcore.app.ref\\7.0.12\\microsoft.netcore.app.ref.7.0.12.nupkg.sha512",
+    "C:\\Users\\Asus\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\7.0.12\\microsoft.aspnetcore.app.ref.7.0.12.nupkg.sha512"
+  ],
   "logs": []
 }

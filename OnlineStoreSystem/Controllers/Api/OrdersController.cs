@@ -16,7 +16,7 @@ namespace OnlineStoreSystem.Controllers.Api
             _context = context;
         }
 
-        
+        // GET: api/orders
         [HttpGet]
         public async Task<ActionResult<IEnumerable<Order>>> GetOrders()
         {
@@ -27,9 +27,7 @@ namespace OnlineStoreSystem.Controllers.Api
                 .ToListAsync();
         }
 
-       
-
-
+        // GET: api/orders/{id}
         [HttpGet("{id}")]
         public async Task<ActionResult<Order>> GetOrder(int id)
         {
@@ -47,10 +45,7 @@ namespace OnlineStoreSystem.Controllers.Api
             return order;
         }
 
-        
-
-
-
+        // POST: api/orders
         [HttpPost]
         public async Task<ActionResult<Order>> CreateOrder(Order order)
         {
@@ -61,9 +56,7 @@ namespace OnlineStoreSystem.Controllers.Api
             return CreatedAtAction(nameof(GetOrder), new { id = order.OrderId }, order);
         }
 
-        
-
-
+        // PUT: api/orders/{id}
         [HttpPut("{id}")]
         public async Task<IActionResult> UpdateOrder(int id, Order order)
         {
@@ -93,9 +86,7 @@ namespace OnlineStoreSystem.Controllers.Api
             return NoContent();
         }
 
-        
-
-
+        // DELETE: api/orders/{id}
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteOrder(int id)
         {
